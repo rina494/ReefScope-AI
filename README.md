@@ -208,9 +208,9 @@ CUDA	Ускорение вычислений на GPU
 https://colab.research.google.com/drive/1ZDvIS4VZoPtaQfrG_Znb0QYOWDUDZh_P?usp=sharing 
 
 **13. Источники**
-1.	CoralscapesV2 Dataset
-2.	SegFormer-B5 — CoralscapesV2
-3.	SegFormer: Simple and Efficient Design for Semantic Segmentation with Transformers
-4.	Hugging Face Transformers Documentation
-5.	PyTorch Documentation
+1.	CoralscapesV2 Dataset https://huggingface.co/datasets/josauder/coralscapesV2 
+2.	SegFormer-B5 — CoralscapesV2 https://huggingface.co/EPFL-ECEO/segformer-b5-finetuned-coralscapesv2-1024-1024-95_class
+3.	SegFormer: Simple and Efficient Design for Semantic Segmentation with Transformers https://arxiv.org/abs/2105.15203 
+4.	Hugging Face Transformers Documentation https://huggingface.co/docs/transformers/ 
+5.	PyTorch Documentation https://pytorch.org/docs/stable/index.html
 
