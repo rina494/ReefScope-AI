@@ -205,6 +205,7 @@ CUDA	Ускорение вычислений на GPU
 Установка необходимых библиотек, загрузка датасета и модели выполняются автоматически.
 
 Открыть проект в Google Colab
+https://colab.research.google.com/drive/1ZDvIS4VZoPtaQfrG_Znb0QYOWDUDZh_P?usp=sharing 
 
 **13. Источники**
 1.	CoralscapesV2 Dataset
